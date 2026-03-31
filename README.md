@@ -7,7 +7,7 @@ The project features a hero section with an interactive image carousel, smooth s
 
 ## Live Demo
 
-- **Vercel** https://room-homepage-responsive.vercel.app/
+- [**Vercel**](https://room-homepage-responsive.vercel.app/)
 
 ---
 
