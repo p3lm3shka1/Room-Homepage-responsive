@@ -7,7 +7,7 @@ The project features a hero section with an interactive image carousel, smooth s
 
 ## Live Demo
 
-- **GitHub Pages:** https://p3lm3shka1.github.io/room-homepage-master/
+- **Vercel** https://room-homepage-responsive.vercel.app/
 
 ---
 
