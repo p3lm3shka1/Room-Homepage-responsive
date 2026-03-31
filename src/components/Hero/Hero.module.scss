@@ -1,0 +1,168 @@
+@use "../../styles/variables" as *;
+
+// Slider
+.slider {
+  grid-column: 1 / 3;
+  grid-row: 1 / 3;
+  position: relative;
+  overflow: hidden;
+
+  @media (max-width: $tablet) {
+    grid-column: 1 / -1;
+    grid-row: 1 / 2;
+  }
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: transform 0.5s ease;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+// CTA
+.cta {
+  grid-column: 3 / 5;
+  grid-row: 1 / 3;
+  z-index: 100;
+  position: relative;
+
+  @media (max-width: $tablet) {
+    grid-column: 1 / -1;
+    grid-row: 2 / 3;
+  }
+}
+
+.ctaWrapper {
+  padding: 0 8rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+
+  @media (max-width: $sm-desktop) {
+    padding: 0 5rem;
+  }
+
+  @media (max-width: $tablet) {
+    padding: 0 7rem;
+  }
+
+  @media (max-width: $phone) {
+    padding: 0 2rem;
+  }
+}
+
+.ctaHeader {
+  font-size: 3.5rem;
+  font-weight: $f-w-600;
+  margin-bottom: $p-2;
+  color: $black;
+  line-height: 1.1;
+
+  @media (max-width: $sm-desktop) {
+    font-size: 3rem;
+  }
+}
+
+.ctaText {
+  margin-bottom: $p-2;
+  color: $grey-500;
+  line-height: 1.5;
+}
+
+.ctaBtn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.shopNow {
+  &,
+  &:link,
+  &:visited {
+    margin-right: $p-2;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    color: $grey-800;
+    text-decoration: none;
+    font-weight: $f-w-600;
+    transition: all 0.2s ease;
+  }
+
+  &:hover {
+    color: $grey-500;
+  }
+
+  &:hover + .ctaIcon {
+    opacity: 0.5;
+  }
+}
+
+.ctaIcon {
+  height: 1.3rem;
+  width: 4rem;
+  transition: opacity 0.2s ease;
+
+  @media (max-width: $sm-desktop) {
+    width: 5rem;
+  }
+}
+
+// Navigation arrows
+.navigation {
+  background-color: $black;
+  height: 8rem;
+  width: calc(100vw - 88.25vw);
+  position: absolute;
+  left: -0.02vw;
+  bottom: 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  @media (max-width: $sm-desktop) {
+    height: 6rem;
+  }
+
+  @media (max-width: $tablet) {
+    top: -54px;
+    width: 10rem;
+    left: calc(100vw - 10rem);
+    bottom: auto;
+  }
+}
+
+.navLeft,
+.navRight {
+  &,
+  &:link,
+  &:visited {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.4s ease;
+  }
+
+  &:hover {
+    background-color: $grey-800;
+  }
+}
+
+.navIcon {
+  height: 2.4rem;
+  width: 1.4rem;
+  cursor: pointer;
+}

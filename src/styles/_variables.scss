@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+
+// Colors
+$white: hsl(0, 100%, 100%);
+$grey-500: hsl(0, 0%, 63%);
+$grey-800: hsl(0, 0%, 27%);
+$black: hsl(0, 0%, 0%);
+
+// Spacing
+$p-0-5: 0.5rem;
+$p-1: 1rem;
+$p-1-5: 1.5rem;
+$p-2: 2rem;
+$p-2-5: 2.5rem;
+$p-3: 3rem;
+$p-3-5: 3.5rem;
+$p-4: 4rem;
+$p-4-5: 4.5rem;
+$p-5: 5rem;
+
+//Fonts
+$font-primary: "League Spartan", sans-serif;
+$f-w-500: 500;
+$f-w-600: 600;
+$f-w-700: 700;
+
+// Breakpoints
+$sm-desktop: 68.75em; // 1100px
+$tablet: 43.75em; // 700px
+$phone: 26.5625em; // 425px
